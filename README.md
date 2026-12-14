@@ -20,11 +20,11 @@ I'm a french developer who likes to build things and share them with everyone �
 #### 📖 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [La Brocante du Web 2026 - 30/11 au 13/12](https://blog.shevarezo.fr/post/2026/12/13/la-brocante-du-web-2026-du-30-11-au-13-12)
 - [War Atlas, une cartographie interactive de toutes les guerres de l&#39;histoire](https://blog.shevarezo.fr/post/2026/12/09/war-atlas-cartographie-interactive-guerres-histoire)
 - [Un widget Windows pour suivre l&#39;utilisation de Claude, Codex et Copilot](https://blog.shevarezo.fr/post/2026/12/02/windows-suivre-utilisation-claude-codex-copilot)
 - [La Brocante du Web 2026 - 16/11 au 29/11](https://blog.shevarezo.fr/post/2026/11/29/la-brocante-du-web-2026-du-16-11-au-29-11)
 - [Dave Plummer, le développeur à l&#39;origine du Gestionnaire des tâches de Windows](https://blog.shevarezo.fr/post/2026/11/25/dave-plummer-developpeur-gestionnaire-des-taches-windows)
-- [Plus besoin de savoir coder : de Dreamweaver à l&#39;IA, une promesse qui revient](https://blog.shevarezo.fr/post/2026/11/18/plus-besoin-de-savoir-coder-de-dreamweaver-a-lia-une-promesse-qui-revient)
 <!-- BLOG-POST-LIST:END -->
 ➡ [More blog posts](https://blog.shevarezo.fr)
 
