@@ -20,11 +20,11 @@ I'm a french developer who likes to build things and share them with everyone �
 #### 📖 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Comment savoir si votre PC peut faire tourner un LLM en local ?](https://blog.shevarezo.fr/post/2026/12/23/comment-savoir-si-votre-pc-peut-faire-tourner-un-llm-en-local)
 - [Qui était Jon Postel, l&#39;un des pères d&#39;Internet ?](https://blog.shevarezo.fr/post/2026/12/16/qui-etait-jon-postel-un-des-peres-internet)
 - [La Brocante du Web 2026 - 30/11 au 13/12](https://blog.shevarezo.fr/post/2026/12/13/la-brocante-du-web-2026-du-30-11-au-13-12)
 - [War Atlas, une cartographie interactive de toutes les guerres de l&#39;histoire](https://blog.shevarezo.fr/post/2026/12/09/war-atlas-cartographie-interactive-guerres-histoire)
 - [Un widget Windows pour suivre l&#39;utilisation de Claude, Codex et Copilot](https://blog.shevarezo.fr/post/2026/12/02/windows-suivre-utilisation-claude-codex-copilot)
-- [La Brocante du Web 2026 - 16/11 au 29/11](https://blog.shevarezo.fr/post/2026/11/29/la-brocante-du-web-2026-du-16-11-au-29-11)
 <!-- BLOG-POST-LIST:END -->
 ➡ [More blog posts](https://blog.shevarezo.fr)
 
